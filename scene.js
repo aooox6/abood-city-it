@@ -169,6 +169,7 @@ const FLAGS = {
     g.fillRect(W * .762, H * .605, W * .014, H * .11); g.fillRect(W * .776, H * .645, W * .055, H * .03); g.beginPath(); g.arc(W * .837, H * .66, H * .022, 0, 7); g.fill(); } },
   de: { w: 600, h: 360, draw: (g, W, H) => stripes(g, W, H, ['#000000', '#dd0000', '#ffce00']) },
   iq: { w: 600, h: 400, draw: (g, W, H) => { stripes(g, W, H, ['#ce1126', '#ffffff', '#000000']); g.fillStyle = '#007a3d'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.direction = 'rtl'; g.font = '900 ' + Math.round(H * .17) + 'px Zain, sans-serif'; g.fillText('الله أكبر', W / 2, H / 2 + H * .005); } },
+  ma: { w: 600, h: 400, draw: (g, W, H) => { g.fillStyle = '#c1272d'; g.fillRect(0, 0, W, H); const R = H * .25, cx = W / 2, cy = H * .52; g.strokeStyle = '#006233'; g.lineWidth = H * .032; g.lineJoin = 'miter'; g.beginPath(); for (let i = 0; i <= 5; i++) { const q = -Math.PI / 2 + i * 4 * Math.PI / 5; g[i ? 'lineTo' : 'moveTo'](cx + Math.cos(q) * R, cy + Math.sin(q) * R); } g.closePath(); g.stroke(); } },
   sy: { w: 600, h: 400, draw: (g, W, H) => { stripes(g, W, H, ['#007a3d', '#ffffff', '#000000']); g.fillStyle = '#ce1126'; for (const k of [.25, .5, .75]) star(g, W * k, H / 2, H * .13, 5, .382); } },
 };
 const flagTex = {}; const texFor = code => flagTex[code] || (flagTex[code] = (() => { const F = FLAGS[code], c = document.createElement('canvas'); c.width = F.w; c.height = F.h; F.draw(c.getContext('2d'), F.w, F.h); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t; })());
