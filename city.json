@@ -2,14 +2,14 @@
  "meta": {
   "layout": "square-spiral-v1+reserved",
   "cell_size_note": "cell [x,y] x cell_size; never renumber slots; reserved cells are skipped",
-  "next_free_slot": 482,
+  "next_free_slot": 488,
   "next_free_cell": [
    -11,
-   -1
+   -7
   ],
-  "total_houses": 482,
-  "followers_count": 481,
-  "episode": 14
+  "total_houses": 488,
+  "followers_count": 487,
+  "episode": 16
  },
  "store": {
   "slot": 0,
@@ -986,10 +986,10 @@
     4,
     2
    ],
-   "name_original": "احمد الزبيري",
-   "name_display": "احمد الزبيري",
-   "handle": "@ahmedz.ai",
-   "status": "resident"
+   "name_original": "الاصــــيل الــــــيماني",
+   "name_display": "الاصــــيل الــــــيماني",
+   "handle": "@sghxj24",
+   "status": "new-ep16"
   },
   {
    "id": "f054",
@@ -1300,10 +1300,10 @@
     5,
     -4
    ],
-   "name_original": "سلمان",
-   "name_display": "سلمان",
-   "handle": "@sl_n3",
-   "status": "resident"
+   "name_original": "am ahmad",
+   "name_display": "am ahmad",
+   "handle": "@am_ahmad_776",
+   "status": "new-ep16"
   },
   {
    "id": "f080",
@@ -1733,10 +1733,10 @@
     2,
     -5
    ],
-   "name_original": "عمر",
-   "name_display": "عمر",
-   "handle": "@omar398683",
-   "status": "resident"
+   "name_original": "ساكن المدينة",
+   "name_display": "ساكن المدينة",
+   "handle": "@xrvn.84",
+   "status": "new-ep16"
   },
   {
    "id": "f116",
@@ -3760,10 +3760,10 @@
     7,
     -8
    ],
-   "name_original": "",
-   "name_display": "",
-   "handle": "@jou3sif",
-   "status": "resident"
+   "name_original": "Elham Baa",
+   "name_display": "Elham Baa",
+   "handle": "@elhame_baa24",
+   "status": "new-ep16"
   },
   {
    "id": "f284",
@@ -4184,10 +4184,10 @@
     -7,
     9
    ],
-   "name_original": "talia🎀",
-   "name_display": "talia",
-   "handle": "@taliahayder",
-   "status": "resident"
+   "name_original": "ملك أبو زهرة",
+   "name_display": "ملك أبو زهرة",
+   "handle": "@mlkbw961",
+   "status": "new-ep16"
   },
   {
    "id": "f319",
@@ -4538,7 +4538,7 @@
    "name_original": "𝐴𝑚𝑒𝑒𝑟♡",
    "name_display": "𝐴𝑚𝑒𝑒𝑟♡",
    "handle": "@ameer_l.m",
-   "status": "new-ep14"
+   "status": "resident"
   },
   {
    "id": "f348",
@@ -4893,7 +4893,7 @@
    "name_original": "«(Abdul Rahim)»",
    "name_display": "«(Abdul Rahim)»",
    "handle": "@bdlrhymknyhr",
-   "status": "new-ep14"
+   "status": "resident"
   },
   {
    "id": "f377",
@@ -5378,11 +5378,10 @@
     -10,
     -10
    ],
-   "name_original": "مازن عبدالرحمن عبده حسن",
-   "name_display": "مازن عبدالرحمن عبده حسن",
-   "handle": "@alimehammde",
-   "status": "resident",
-   "flag": "ye"
+   "name_original": "Abdullah Albabtain",
+   "name_display": "Abdullah Albabtain",
+   "handle": "@abdullahab6667",
+   "status": "new-ep16"
   },
   {
    "id": "f417",
@@ -5796,7 +5795,7 @@
    "name_original": "زهير اللبابيدي",
    "name_display": "زهير اللبابيدي",
    "handle": "@llbbydyzh",
-   "status": "new-ep14"
+   "status": "resident"
   },
   {
    "id": "f451",
@@ -5808,7 +5807,7 @@
    "name_original": "Abu Al-Wahid",
    "name_display": "Abu Al-Wahid",
    "handle": "@m20_06uh",
-   "status": "new-ep14"
+   "status": "resident"
   },
   {
    "id": "f452",
@@ -5820,7 +5819,7 @@
    "name_original": "ابراهيم الرفاعي",
    "name_display": "ابراهيم الرفاعي",
    "handle": "@abrahym27928",
-   "status": "new-ep14"
+   "status": "resident"
   },
   {
    "id": "f453",
@@ -5832,7 +5831,7 @@
    "name_original": "هزيم الرعد",
    "name_display": "هزيم الرعد",
    "handle": "@omosama_mo",
-   "status": "new-ep14"
+   "status": "resident"
   },
   {
    "id": "f454",
@@ -5844,7 +5843,7 @@
    "name_original": "Emad Diab",
    "name_display": "Emad Diab",
    "handle": "@emad38316",
-   "status": "new-ep14"
+   "status": "resident"
   },
   {
    "id": "f455",
@@ -5856,7 +5855,7 @@
    "name_original": "Aws Emran",
    "name_display": "Aws Emran",
    "handle": "@awsemran",
-   "status": "new-ep14"
+   "status": "resident"
   },
   {
    "id": "f456",
@@ -5868,7 +5867,7 @@
    "name_original": "la_f3_🥷🐍",
    "name_display": "la_f3_🥷🐍",
    "handle": "@nadinchouchene",
-   "status": "new-ep14"
+   "status": "resident"
   },
   {
    "id": "f457",
@@ -5880,7 +5879,7 @@
    "name_original": "علي حازم",
    "name_display": "علي حازم",
    "handle": "@cy8s_",
-   "status": "new-ep14"
+   "status": "resident"
   },
   {
    "id": "f458",
@@ -5892,7 +5891,7 @@
    "name_original": "محمد الفاعوري",
    "name_display": "محمد الفاعوري",
    "handle": "@mhmd9682289",
-   "status": "new-ep14"
+   "status": "resident"
   },
   {
    "id": "f459",
@@ -5904,7 +5903,7 @@
    "name_original": "ساكن المدينة",
    "name_display": "ساكن المدينة",
    "handle": "@raya.n74747",
-   "status": "new-ep14"
+   "status": "resident"
   },
   {
    "id": "f460",
@@ -5916,7 +5915,7 @@
    "name_original": "⚡L",
    "name_display": "⚡L",
    "handle": "@louai._.ame",
-   "status": "new-ep14"
+   "status": "resident"
   },
   {
    "id": "f461",
@@ -5928,7 +5927,7 @@
    "name_original": "Motaz Hammad",
    "name_display": "Motaz Hammad",
    "handle": "@motaz.m.hammad",
-   "status": "new-ep14"
+   "status": "resident"
   },
   {
    "id": "f462",
@@ -5940,7 +5939,7 @@
    "name_original": "راضي البلوشي",
    "name_display": "راضي البلوشي",
    "handle": "@rdy_lblwshy",
-   "status": "new-ep14"
+   "status": "resident"
   },
   {
    "id": "f463",
@@ -5952,7 +5951,7 @@
    "name_original": "YANAL™ABU™DRAA",
    "name_display": "YANAL™ABU™DRAA",
    "handle": "@yana.labudraa92",
-   "status": "new-ep14"
+   "status": "resident"
   },
   {
    "id": "f464",
@@ -5964,7 +5963,7 @@
    "name_original": "🔥BASSIM🔥",
    "name_display": "🔥BASSIM🔥",
    "handle": "@bassim_2013",
-   "status": "new-ep14"
+   "status": "resident"
   },
   {
    "id": "f465",
@@ -5976,7 +5975,7 @@
    "name_original": "『 هيثم الخنفري 』",
    "name_display": "『 هيثم الخنفري 』",
    "handle": "@ha_ysam",
-   "status": "new-ep14"
+   "status": "resident"
   },
   {
    "id": "f466",
@@ -5988,7 +5987,7 @@
    "name_original": "Saad👻",
    "name_display": "Saad👻",
    "handle": "@ullm__saad05",
-   "status": "new-ep14"
+   "status": "resident"
   },
   {
    "id": "f467",
@@ -6000,7 +5999,7 @@
    "name_original": "ساكن المدينة",
    "name_display": "ساكن المدينة",
    "handle": "@edrissff13",
-   "status": "new-ep14"
+   "status": "resident"
   },
   {
    "id": "f468",
@@ -6012,7 +6011,7 @@
    "name_original": "anass__🖕🤙",
    "name_display": "anass__🖕🤙",
    "handle": "@sime___rt",
-   "status": "new-ep14"
+   "status": "resident"
   },
   {
    "id": "f469",
@@ -6024,7 +6023,7 @@
    "name_original": "مدينتنا",
    "name_display": "مدينتنا",
    "handle": "@madinatna.ar",
-   "status": "new-ep14"
+   "status": "resident"
   },
   {
    "id": "f470",
@@ -6036,7 +6035,7 @@
    "name_original": ".",
    "name_display": ".",
    "handle": "@koala.9653745",
-   "status": "new-ep14"
+   "status": "resident"
   },
   {
    "id": "f471",
@@ -6048,7 +6047,7 @@
    "name_original": "لوفي",
    "name_display": "لوفي",
    "handle": "@ayadnahy030",
-   "status": "new-ep14"
+   "status": "resident"
   },
   {
    "id": "f472",
@@ -6060,7 +6059,7 @@
    "name_original": "Zed",
    "name_display": "Zed",
    "handle": "@zed.al.showaa",
-   "status": "new-ep14"
+   "status": "resident"
   },
   {
    "id": "f473",
@@ -6072,7 +6071,7 @@
    "name_original": "مُحَمَّدْ || ١٤٣٥ هـ",
    "name_display": "مُحَمَّدْ || ١٤٣٥ هـ",
    "handle": "@7ayn.13",
-   "status": "new-ep14"
+   "status": "resident"
   },
   {
    "id": "f474",
@@ -6084,7 +6083,7 @@
    "name_original": "ذياب جابرالرفيعي",
    "name_display": "ذياب جابرالرفيعي",
    "handle": "@dhybjbrlrfyy",
-   "status": "new-ep14"
+   "status": "resident"
   },
   {
    "id": "f475",
@@ -6096,7 +6095,7 @@
    "name_original": "Ahmed ben salah",
    "name_display": "Ahmed ben salah",
    "handle": "@ahmed_ben_salah9",
-   "status": "new-ep14"
+   "status": "resident"
   },
   {
    "id": "f476",
@@ -6108,7 +6107,7 @@
    "name_original": "👑 Ahmad Hakem👑",
    "name_display": "👑 Ahmad Hakem👑",
    "handle": "@ahmad4907621",
-   "status": "new-ep14"
+   "status": "resident"
   },
   {
    "id": "f477",
@@ -6117,10 +6116,10 @@
     -11,
     4
    ],
-   "name_original": "Yazan",
-   "name_display": "Yazan",
-   "handle": "@fheyydh60800",
-   "status": "new-ep14"
+   "name_original": "ساكن المدينة",
+   "name_display": "ساكن المدينة",
+   "handle": "@mynslymnrshwny",
+   "status": "new-ep16"
   },
   {
    "id": "f478",
@@ -6132,7 +6131,7 @@
    "name_original": "muha_met_cr7",
    "name_display": "muha_met_cr7",
    "handle": "@muha_met_cr7",
-   "status": "new-ep14",
+   "status": "resident",
    "flag": "tr"
   },
   {
@@ -6145,7 +6144,7 @@
    "name_original": "ابو يوسف",
    "name_display": "ابو يوسف",
    "handle": "@mhmd1098360",
-   "status": "new-ep14"
+   "status": "resident"
   },
   {
    "id": "f480",
@@ -6157,7 +6156,7 @@
    "name_original": "أبو زياد🦅",
    "name_display": "أبو زياد🦅",
    "handle": "@ta.r_q7",
-   "status": "new-ep14"
+   "status": "resident"
   },
   {
    "id": "f481",
@@ -6169,7 +6168,79 @@
    "name_original": "HASAN",
    "name_display": "HASAN",
    "handle": "@hasandrope",
-   "status": "new-ep14"
+   "status": "resident"
+  },
+  {
+   "id": "f482",
+   "slot": 482,
+   "cell": [
+    -11,
+    -1
+   ],
+   "name_original": "{♥︎BELAL♠︎}",
+   "name_display": "{♥︎BELAL♠︎}",
+   "handle": "@nash_me000",
+   "status": "new-ep16"
+  },
+  {
+   "id": "f483",
+   "slot": 483,
+   "cell": [
+    -11,
+    -2
+   ],
+   "name_original": "Zainab",
+   "name_display": "Zainab",
+   "handle": "@zainab.aljubouri1",
+   "status": "new-ep16"
+  },
+  {
+   "id": "f484",
+   "slot": 484,
+   "cell": [
+    -11,
+    -3
+   ],
+   "name_original": "ساكن المدينة",
+   "name_display": "ساكن المدينة",
+   "handle": "@sukirimohamed",
+   "status": "new-ep16"
+  },
+  {
+   "id": "f485",
+   "slot": 485,
+   "cell": [
+    -11,
+    -4
+   ],
+   "name_original": "ساكن المدينة",
+   "name_display": "ساكن المدينة",
+   "handle": "@xavi.er333_3",
+   "status": "new-ep16"
+  },
+  {
+   "id": "f486",
+   "slot": 486,
+   "cell": [
+    -11,
+    -5
+   ],
+   "name_original": "Mamat Firas",
+   "name_display": "Mamat Firas",
+   "handle": "@omefirasabbad",
+   "status": "new-ep16"
+  },
+  {
+   "id": "f487",
+   "slot": 487,
+   "cell": [
+    -11,
+    -6
+   ],
+   "name_original": "عراب المافيا",
+   "name_display": "عراب المافيا",
+   "handle": "@saddabualrub",
+   "status": "new-ep16"
   }
  ],
  "site": {
