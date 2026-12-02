@@ -2,13 +2,13 @@
  "meta": {
   "layout": "square-spiral-v1+reserved",
   "cell_size_note": "cell [x,y] x cell_size; never renumber slots; reserved cells are skipped",
-  "next_free_slot": 488,
+  "next_free_slot": 510,
   "next_free_cell": [
-   -11,
-   -7
+   7,
+   -11
   ],
-  "total_houses": 488,
-  "followers_count": 487,
+  "total_houses": 510,
+  "followers_count": 509,
   "episode": 16
  },
  "store": {
@@ -5281,10 +5281,10 @@
     -10,
     -2
    ],
-   "name_original": "🎖️طــــه𓆩𝐓𝐀𝐇𝐀𓆪𓆪🎖️",
-   "name_display": "🎖️طــــه𓆩𝐓𝐀𝐇𝐀𓆪𓆪🎖️",
-   "handle": "@tx1.121",
-   "status": "resident"
+   "name_original": "ابراهيم محمد",
+   "name_display": "ابراهيم محمد",
+   "handle": "@hmdsalmhmd831",
+   "status": "new-ep17"
   },
   {
    "id": "f409",
@@ -5523,11 +5523,10 @@
     2,
     -10
    ],
-   "name_original": "هاجروسافر",
-   "name_display": "هاجروسافر",
-   "handle": "@rhino.770776",
-   "status": "resident",
-   "flag": "ye"
+   "name_original": "ســـالـــم الدرديـــســي",
+   "name_display": "سالم الدرديسي",
+   "handle": "@salem__dardisi",
+   "status": "new-ep17"
   },
   {
    "id": "f429",
@@ -6241,6 +6240,271 @@
    "name_display": "عراب المافيا",
    "handle": "@saddabualrub",
    "status": "new-ep16"
+  },
+  {
+   "id": "f488",
+   "slot": 488,
+   "cell": [
+    -11,
+    -7
+   ],
+   "name_original": "عبد الباسيط البيوش",
+   "name_display": "عبد الباسيط البيوش",
+   "handle": "@bdlbsytlbywsh",
+   "status": "new-ep17"
+  },
+  {
+   "id": "f489",
+   "slot": 489,
+   "cell": [
+    -11,
+    -8
+   ],
+   "name_original": "ألغريبة",
+   "name_display": "ألغريبة",
+   "handle": "@alghrybt7",
+   "status": "new-ep17"
+  },
+  {
+   "id": "f490",
+   "slot": 490,
+   "cell": [
+    -11,
+    -9
+   ],
+   "name_original": "أم ماهر",
+   "name_display": "أم ماهر",
+   "handle": "@mmhr8544",
+   "status": "new-ep17"
+  },
+  {
+   "id": "f491",
+   "slot": 491,
+   "cell": [
+    -11,
+    -10
+   ],
+   "name_original": "عبد الرحمن",
+   "name_display": "عبد الرحمن",
+   "handle": "@bd56539",
+   "status": "new-ep17"
+  },
+  {
+   "id": "f492",
+   "slot": 492,
+   "cell": [
+    -11,
+    -11
+   ],
+   "name_original": "عثمان",
+   "name_display": "عثمان",
+   "handle": "@bear.4824836",
+   "status": "new-ep17"
+  },
+  {
+   "id": "f493",
+   "slot": 493,
+   "cell": [
+    -10,
+    -11
+   ],
+   "name_original": "𝑀𝑎𝑟𝑤𝑎🦢🌷",
+   "name_display": "Marwa",
+   "handle": "@i.i.im2",
+   "status": "new-ep17"
+  },
+  {
+   "id": "f494",
+   "slot": 494,
+   "cell": [
+    -9,
+    -11
+   ],
+   "name_original": "محمدالعودات",
+   "name_display": "محمدالعودات",
+   "handle": "@mhmdalwdat6",
+   "status": "new-ep17"
+  },
+  {
+   "id": "f495",
+   "slot": 495,
+   "cell": [
+    -8,
+    -11
+   ],
+   "name_original": "شهاب الشهابي",
+   "name_display": "شهاب الشهابي",
+   "handle": "@shehabaalshehab",
+   "status": "new-ep17"
+  },
+  {
+   "id": "f496",
+   "slot": 496,
+   "cell": [
+    -7,
+    -11
+   ],
+   "name_original": "محمد عبدالرحمن عبدون",
+   "name_display": "محمد عبدالرحمن عبدون",
+   "handle": "@mohamed_abdoon1",
+   "status": "new-ep17"
+  },
+  {
+   "id": "f497",
+   "slot": 497,
+   "cell": [
+    -6,
+    -11
+   ],
+   "name_original": "ماجد محمد",
+   "name_display": "ماجد محمد",
+   "handle": "@maged_2016_",
+   "status": "new-ep17"
+  },
+  {
+   "id": "f498",
+   "slot": 498,
+   "cell": [
+    -5,
+    -11
+   ],
+   "name_original": "زوله هادئه",
+   "name_display": "زوله هادئه",
+   "handle": "@riham_96j",
+   "status": "new-ep17"
+  },
+  {
+   "id": "f499",
+   "slot": 499,
+   "cell": [
+    -4,
+    -11
+   ],
+   "name_original": "Rouha Alhag Kozo",
+   "name_display": "Rouha Alhag Kozo",
+   "handle": "@rouhaalhag",
+   "status": "new-ep17"
+  },
+  {
+   "id": "f500",
+   "slot": 500,
+   "cell": [
+    -3,
+    -11
+   ],
+   "name_original": "Malk slit || ملك سليط",
+   "name_display": "Malk slit || ملك سليط",
+   "handle": "@malk_slit1",
+   "status": "new-ep17",
+   "flag": "ps"
+  },
+  {
+   "id": "f501",
+   "slot": 501,
+   "cell": [
+    -2,
+    -11
+   ],
+   "name_original": "Farah Elawady",
+   "name_display": "Farah Elawady",
+   "handle": "@farahelawadi",
+   "status": "new-ep17"
+  },
+  {
+   "id": "f502",
+   "slot": 502,
+   "cell": [
+    -1,
+    -11
+   ],
+   "name_original": "𝕐. 𝔸",
+   "name_display": "Y. A",
+   "handle": "@ym___ij13",
+   "status": "new-ep17"
+  },
+  {
+   "id": "f503",
+   "slot": 503,
+   "cell": [
+    0,
+    -11
+   ],
+   "name_original": "Mhamad Tarshishi",
+   "name_display": "Mhamad Tarshishi",
+   "handle": "@tarshishi.mhamad",
+   "status": "new-ep17"
+  },
+  {
+   "id": "f504",
+   "slot": 504,
+   "cell": [
+    1,
+    -11
+   ],
+   "name_original": "Gh Radwan",
+   "name_display": "Gh Radwan",
+   "handle": "@omyazan8249",
+   "status": "new-ep17"
+  },
+  {
+   "id": "f505",
+   "slot": 505,
+   "cell": [
+    2,
+    -11
+   ],
+   "name_original": "ayoubz_sanzelin",
+   "name_display": "ayoubz_sanzelin",
+   "handle": "@ayoubz_sanzelin",
+   "status": "new-ep17"
+  },
+  {
+   "id": "f506",
+   "slot": 506,
+   "cell": [
+    3,
+    -11
+   ],
+   "name_original": "leader gold",
+   "name_display": "leader gold",
+   "handle": "@luuux_leader__x",
+   "status": "new-ep17"
+  },
+  {
+   "id": "f507",
+   "slot": 507,
+   "cell": [
+    4,
+    -11
+   ],
+   "name_original": "abid b farshukh",
+   "name_display": "abid b farshukh",
+   "handle": "@abidbfarshukh",
+   "status": "new-ep17"
+  },
+  {
+   "id": "f508",
+   "slot": 508,
+   "cell": [
+    5,
+    -11
+   ],
+   "name_original": "BEIRUTIA agent",
+   "name_display": "BEIRUTIA agent",
+   "handle": "@b7a.cr7",
+   "status": "new-ep17"
+  },
+  {
+   "id": "f509",
+   "slot": 509,
+   "cell": [
+    6,
+    -11
+   ],
+   "name_original": "𝕰𝖗𝖊𝖓 𝖄𝖊𝖆𝖌𝖊𝖗",
+   "name_display": "Eren Yeager",
+   "handle": "@youssef_mk_official",
+   "status": "new-ep17"
   }
  ],
  "site": {

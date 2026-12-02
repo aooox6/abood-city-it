@@ -163,6 +163,7 @@ const stripes = (g, W, H, cols) => cols.forEach((c, i) => { g.fillStyle = c; g.f
 const FLAGS = {
   tr: { w: 600, h: 400, draw: (g, W, H) => { g.fillStyle = '#e30a17'; g.fillRect(0, 0, W, H); const circ = (x, r, c) => { g.fillStyle = c; g.beginPath(); g.arc(x, H / 2, r, 0, Math.PI * 2); g.fill(); }; circ(H * .5, H * .25, '#ffffff'); circ(H * .5625, H * .2, '#e30a17'); g.fillStyle = '#ffffff'; g.save(); g.translate(H * .87, H / 2); g.rotate(-Math.PI / 2); star(g, 0, 0, H * .125, 5, .382); g.restore(); } },
   jo: { w: 600, h: 300, draw: (g, W, H) => { stripes(g, W, H, ['#000000', '#ffffff', '#007a3d']); g.fillStyle = '#ce1126'; g.beginPath(); g.moveTo(0, 0); g.lineTo(W / 2, H / 2); g.lineTo(0, H); g.closePath(); g.fill(); g.fillStyle = '#ffffff'; star(g, W * .155, H / 2, H * .095, 7, .48); } },
+  ps: { w: 600, h: 300, draw: (g, W, H) => { stripes(g, W, H, ['#000000', '#ffffff', '#007a3d']); g.fillStyle = '#ce1126'; g.beginPath(); g.moveTo(0, 0); g.lineTo(W * .3, H / 2); g.lineTo(0, H); g.closePath(); g.fill(); } },
   ye: { w: 600, h: 400, draw: (g, W, H) => stripes(g, W, H, ['#ce1126', '#ffffff', '#000000']) },
   sa: { w: 600, h: 400, draw: (g, W, H) => { g.fillStyle = '#006c35'; g.fillRect(0, 0, W, H); g.fillStyle = '#ffffff'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.direction = 'rtl'; fitText(g, 'لا إله إلا الله محمد رسول الله', 900, 96, W * .84); g.fillText('لا إله إلا الله محمد رسول الله', W / 2, H * .41);
     // sword: blade pointing to the viewer's left, hilt on the right
