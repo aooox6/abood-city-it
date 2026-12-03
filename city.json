@@ -2,13 +2,13 @@
  "meta": {
   "layout": "square-spiral-v1+reserved",
   "cell_size_note": "cell [x,y] x cell_size; never renumber slots; reserved cells are skipped",
-  "next_free_slot": 510,
+  "next_free_slot": 531,
   "next_free_cell": [
-   7,
-   -11
+   12,
+   5
   ],
-  "total_houses": 510,
-  "followers_count": 509,
+  "total_houses": 531,
+  "followers_count": 530,
   "episode": 16
  },
  "store": {
@@ -4547,11 +4547,10 @@
     1,
     -9
    ],
-   "name_original": "I’m",
-   "name_display": "I’m",
-   "handle": "@vj_.e2",
-   "status": "resident",
-   "flag": "ye"
+   "name_original": "دحــــــــوم🫀🇸🇦🇾🇪",
+   "name_display": "دحوم🇸🇦🇾🇪",
+   "handle": "@dhoome967",
+   "status": "new-ep17"
   },
   {
    "id": "f349",
@@ -4598,11 +4597,10 @@
     5,
     -9
    ],
-   "name_original": "صادق البرق",
-   "name_display": "صادق البرق",
-   "handle": "@v.d0u",
-   "status": "resident",
-   "flag": "ye"
+   "name_original": "Hamit Can",
+   "name_display": "Hamit Can",
+   "handle": "@hamitcan35r",
+   "status": "new-ep17"
   },
   {
    "id": "f353",
@@ -4890,10 +4888,10 @@
     10,
     10
    ],
-   "name_original": "«(Abdul Rahim)»",
-   "name_display": "«(Abdul Rahim)»",
-   "handle": "@bdlrhymknyhr",
-   "status": "resident"
+   "name_original": "HeDi😛😊king",
+   "name_display": "HeDiking",
+   "handle": "@msaknihedi",
+   "status": "new-ep17"
   },
   {
    "id": "f377",
@@ -6019,10 +6017,10 @@
     -10,
     11
    ],
-   "name_original": "مدينتنا",
-   "name_display": "مدينتنا",
-   "handle": "@madinatna.ar",
-   "status": "resident"
+   "name_original": "أْبـُوً مًـحًـمٓـد ِ📿🌷",
+   "name_display": "أبو محمٓد",
+   "handle": "@zhyrmhmdqwsh",
+   "status": "new-ep17"
   },
   {
    "id": "f470",
@@ -6504,6 +6502,259 @@
    "name_original": "𝕰𝖗𝖊𝖓 𝖄𝖊𝖆𝖌𝖊𝖗",
    "name_display": "Eren Yeager",
    "handle": "@youssef_mk_official",
+   "status": "new-ep17"
+  },
+  {
+   "id": "f510",
+   "slot": 510,
+   "cell": [
+    7,
+    -11
+   ],
+   "name_original": "♠♥♠",
+   "name_display": "rrr_261114",
+   "handle": "@rrr_261114",
+   "status": "new-ep17"
+  },
+  {
+   "id": "f511",
+   "slot": 511,
+   "cell": [
+    8,
+    -11
+   ],
+   "name_original": "😈⚽:)꒰⁠⑅⁠ᵕ⁠༚⁠ᵕ⁠꒱⁠˖⁠♡",
+   "name_display": "sahemomar520",
+   "handle": "@sahemomar520",
+   "status": "new-ep17"
+  },
+  {
+   "id": "f512",
+   "slot": 512,
+   "cell": [
+    9,
+    -11
+   ],
+   "name_original": "asmaa momane",
+   "name_display": "asmaa momane",
+   "handle": "@asmaamomane",
+   "status": "new-ep17"
+  },
+  {
+   "id": "f513",
+   "slot": 513,
+   "cell": [
+    10,
+    -11
+   ],
+   "name_original": "🔥🔫Qusay Marsto 🤠😈",
+   "name_display": "Qusay Marsto",
+   "handle": "@qusaybmw5",
+   "status": "new-ep17"
+  },
+  {
+   "id": "f514",
+   "slot": 514,
+   "cell": [
+    11,
+    -11
+   ],
+   "name_original": "مـحمد ال دريد✨🤍",
+   "name_display": "محمد ال دريد",
+   "handle": "@o5d_i",
+   "status": "new-ep17"
+  },
+  {
+   "id": "f515",
+   "slot": 515,
+   "cell": [
+    12,
+    -11
+   ],
+   "name_original": "I'm ayad_go",
+   "name_display": "I'm ayad_go",
+   "handle": "@hey_ayad_67",
+   "status": "new-ep17"
+  },
+  {
+   "id": "f516",
+   "slot": 516,
+   "cell": [
+    12,
+    -10
+   ],
+   "name_original": "خليل الغزاوي",
+   "name_display": "خليل الغزاوي",
+   "handle": "@aatymh9",
+   "status": "new-ep17"
+  },
+  {
+   "id": "f517",
+   "slot": 517,
+   "cell": [
+    12,
+    -9
+   ],
+   "name_original": "Ayham shawahny",
+   "name_display": "Ayham shawahny",
+   "handle": "@ayhamshawahny",
+   "status": "new-ep17"
+  },
+  {
+   "id": "f518",
+   "slot": 518,
+   "cell": [
+    12,
+    -8
+   ],
+   "name_original": "MKDAD💀👍",
+   "name_display": "MKDAD",
+   "handle": "@mqdad701",
+   "status": "new-ep17"
+  },
+  {
+   "id": "f519",
+   "slot": 519,
+   "cell": [
+    12,
+    -7
+   ],
+   "name_original": "Nazkialhabasi",
+   "name_display": "Nazkialhabasi",
+   "handle": "@nazkialhabasi",
+   "status": "new-ep17"
+  },
+  {
+   "id": "f520",
+   "slot": 520,
+   "cell": [
+    12,
+    -6
+   ],
+   "name_original": "𝐀𝐇𝐌𝐄𝐃",
+   "name_display": "AHMED",
+   "handle": "@ahmed._.can38",
+   "status": "new-ep17"
+  },
+  {
+   "id": "f521",
+   "slot": 521,
+   "cell": [
+    12,
+    -5
+   ],
+   "name_original": "ًِ",
+   "name_display": "alm_978_",
+   "handle": "@alm_978_",
+   "status": "new-ep17"
+  },
+  {
+   "id": "f522",
+   "slot": 522,
+   "cell": [
+    12,
+    -4
+   ],
+   "name_original": "Yazan Sbaah",
+   "name_display": "Yazan Sbaah",
+   "handle": "@yazansbaah",
+   "status": "new-ep17",
+   "flag": "jo"
+  },
+  {
+   "id": "f523",
+   "slot": 523,
+   "cell": [
+    12,
+    -3
+   ],
+   "name_original": "Zaid Basem",
+   "name_display": "Zaid Basem",
+   "handle": "@zaidbasem9",
+   "status": "new-ep17"
+  },
+  {
+   "id": "f524",
+   "slot": 524,
+   "cell": [
+    12,
+    -2
+   ],
+   "name_original": "najm aliens",
+   "name_display": "najm aliens",
+   "handle": "@najmdin__",
+   "status": "new-ep17"
+  },
+  {
+   "id": "f525",
+   "slot": 525,
+   "cell": [
+    12,
+    -1
+   ],
+   "name_original": "issraa bakhou",
+   "name_display": "issraa bakhou",
+   "handle": "@issraabakhou",
+   "status": "new-ep17"
+  },
+  {
+   "id": "f526",
+   "slot": 526,
+   "cell": [
+    12,
+    0
+   ],
+   "name_original": "Laith",
+   "name_display": "Laith",
+   "handle": "@lythkhldwnhjzyn",
+   "status": "new-ep17"
+  },
+  {
+   "id": "f527",
+   "slot": 527,
+   "cell": [
+    12,
+    1
+   ],
+   "name_original": "mohamde _-EL",
+   "name_display": "mohamde _-EL",
+   "handle": "@_el.mohamde",
+   "status": "new-ep17"
+  },
+  {
+   "id": "f528",
+   "slot": 528,
+   "cell": [
+    12,
+    2
+   ],
+   "name_original": "منى العلي",
+   "name_display": "منى العلي",
+   "handle": "@mny.ally",
+   "status": "new-ep17"
+  },
+  {
+   "id": "f529",
+   "slot": 529,
+   "cell": [
+    12,
+    3
+   ],
+   "name_original": "albalushii_67",
+   "name_display": "albalushii_67",
+   "handle": "@f71a_13",
+   "status": "new-ep17"
+  },
+  {
+   "id": "f530",
+   "slot": 530,
+   "cell": [
+    12,
+    4
+   ],
+   "name_original": "mny76155",
+   "name_display": "mny76155",
+   "handle": "@mny76155",
    "status": "new-ep17"
   }
  ],
