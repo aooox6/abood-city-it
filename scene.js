@@ -405,4 +405,31 @@ function setNight(on) {
 }
 const getNight = () => isNight;
 
+// ---------- episode 18: hospital + university (outer ring) ----------
+const LL = (c, o = {}) => new THREE.MeshLambertMaterial({ color: c, ...o });
+const BB = (c, o = {}) => new THREE.MeshBasicMaterial({ color: c, ...o });
+const putN = (g, geo, mat, x, y, z) => { const m = new THREE.Mesh(geo, mat); m.position.set(x, y, z); g.add(m); return m; };
+const padM = () => { const m = new THREE.Mesh(new THREE.PlaneGeometry(13, 11).rotateX(-Math.PI / 2), LL('#d8cdb0')); m.position.y = .1; return m; };
+function labelTex(txt, color, bg) { const c = document.createElement('canvas'); c.width = c.height = 256; const g = c.getContext('2d'); g.fillStyle = bg; g.beginPath(); g.arc(128, 128, 120, 0, 7); g.fill(); g.fillStyle = color; g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = '900 200px Zain, sans-serif'; g.fillText(txt, 128, 140); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t; }
+// ---- the three new buildings (outer ring, next to the existing blocks)
+function hospital() { const g = new THREE.Group(); g.add(padM());
+  putN(g, BX(11, 4.2, 8.4), LL('#f3f5f7'), 0, 2.2, 0); putN(g, BX(11.6, .5, 9), LL('#ffffff'), 0, 4.55, 0);
+  putN(g, BX(1.4, .25, 5), BB('#e5262f'), 0, 4.9, 0); putN(g, BX(5, .25, 1.4), BB('#e5262f'), 0, 4.9, 0);
+  for (const x of [-3.6, -1.2, 1.2, 3.6]) putN(g, BX(1.4, 1.2, .14), LL('#5aa7e0'), x, 2.6, 4.25);
+  putN(g, BX(2.4, 2.2, .14), LL('#4b6b86'), 0, 1.2, 4.25); putN(g, BX(4, .3, 1.6), LL('#e5262f'), 0, 2.6 + 1.1, 4.9);
+  putN(g, BX(3, 3.2, 3), LL('#e9edf0'), 7.3, 1.7, -1.5);
+  const amb = putN(g, BX(2.2, 1.1, 1.1), LL('#ffffff'), -7.4, .7, 3); putN(g, BX(.3, .5, .12), BB('#e5262f'), -7.4, .9, 3.6);
+  return g; }
+function university() { const g = new THREE.Group(); g.add(padM());
+  putN(g, BX(12, 4, 8), LL('#ece0c4'), 0, 2.1, 0); putN(g, BX(12.6, .45, 8.6), LL('#f8f2e2'), 0, 4.3, 0);
+  for (let i = -3; i <= 3; i++) putN(g, new THREE.CylinderGeometry(.28, .28, 3.6, 8), LL('#f8f2e2'), i * 1.6, 1.9, 4.5);
+  putN(g, BX(12.2, .35, 1.4), LL('#f8f2e2'), 0, 3.85, 4.5);
+  const dome = putN(g, new THREE.SphereGeometry(3.1, 20, 12, 0, 6.29, 0, 1.57), LL('#2a6fd6'), 0, 4.5, 0);
+  putN(g, new THREE.CylinderGeometry(.14, .14, 3, 6), LL('#d9dde3'), 0, 9, 0); putN(g, BX(1.8, 1.1, .1), BB('#ffd45a'), .95, 9.9, 0);
+  for (const x of [-4.4, 4.4]) putN(g, BX(1.4, 1.3, .14), LL('#5e92c0'), x, 2.2, 4.05);
+  return g; }
+
+const OFFN = { hospital: [6, 0], university: [0, -6] };
+const newB = {}; for (const [id, fn] of [['hospital', hospital], ['university', university]]) { const g = fn(); const p = svPos(id).clone(); p.x += OFFN[id][0]; p.z += OFFN[id][1]; g.position.copy(p); g.scale.setScalar(1.3); scene.add(g); newB[id] = g; }
+
 export { projects, trees, flags, waveFlags, setNight, getNight, bank, shahid,  THREE, renderer, scene, camera, houses, storeH, cinema, mosque, groundMat, sky, dust, CITY, CELL, cellPos, SV, svPos, plotN, plotM, ghost, pad, sprite };
