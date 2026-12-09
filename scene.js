@@ -432,4 +432,35 @@ function university() { const g = new THREE.Group(); g.add(padM());
 const OFFN = { hospital: [6, 0], university: [0, -6] };
 const newB = {}; for (const [id, fn] of [['hospital', hospital], ['university', university]]) { const g = fn(); const p = svPos(id).clone(); p.x += OFFN[id][0]; p.z += OFFN[id][1]; g.position.copy(p); g.scale.setScalar(1.3); scene.add(g); newB[id] = g; }
 
-export { projects, trees, flags, waveFlags, setNight, getNight, bank, shahid,  THREE, renderer, scene, camera, houses, storeH, cinema, mosque, groundMat, sky, dust, CITY, CELL, cellPos, SV, svPos, plotN, plotM, ghost, pad, sprite };
+// ---------- episode 19: AI lab (ChatGPT/Gemini), Canva studio, numbers tower (outer ring west) ----------
+const GEM_TEX = await new Promise(res => new THREE.TextureLoader().load('gemini.png', t => { t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; res(t); }));
+const CYN = (a, b, h, n = 16) => new THREE.CylinderGeometry(a, b, h, n);
+const textTexN = (txt, fg, bg, w = 512, h = 256, font = '900 150px Zain, sans-serif', r = 40) => { const c = document.createElement('canvas'); c.width = w; c.height = h; const g = c.getContext('2d'); if (bg) { g.fillStyle = bg; g.beginPath(); g.roundRect(6, 6, w - 12, h - 12, r); g.fill(); } g.fillStyle = fg; g.textAlign = 'center'; g.textBaseline = 'middle'; g.direction = 'ltr'; g.font = font; g.fillText(txt, w / 2, h / 2 + 8); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t; };
+const planeN = (tex, w, h) => new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ map: tex, transparent: true, side: THREE.DoubleSide }));
+function aiLab() { const g = new THREE.Group(); g.add(padM());
+  putN(g, BX(11, 4.4, 8.4), LL('#d9e2f0'), 0, 2.3, 0); putN(g, BX(11.6, .5, 9), LL('#f5f8ff'), 0, 4.65, 0);
+  for (const x of [-3.6, -1.2, 1.2, 3.6]) putN(g, BX(1.5, 1.7, .14), LL('#2fd0ff', { emissive: '#1aa7d6', emissiveIntensity: .8 }), x, 2.6, 4.25);
+  putN(g, new THREE.SphereGeometry(2.8, 20, 12, 0, 6.29, 0, 1.57), LL('#7a5cff', { emissive: '#4a2fd0', emissiveIntensity: .6 }), 0, 4.9, 0);
+  putN(g, BX(3, 2.2, .14), LL('#2a3a58'), 0, 1.2, 4.25);
+  const gp = planeN(GEM_TEX, 6, 6); gp.position.set(-3.2, 12.2, 0); g.add(gp);
+  const cg = planeN(textTexN('ChatGPT', '#ffffff', '#10a37f', 640, 256, '900 120px Zain, sans-serif'), 6.8, 2.7); cg.position.set(3.4, 12.2, 0); g.add(cg);
+  putN(g, CYN(.14, .14, 7), LL('#c9d3e6'), -3.2, 8.3, 0); putN(g, CYN(.14, .14, 7), LL('#c9d3e6'), 3.4, 8.3, 0);
+  return g; }
+function studio() { const g = new THREE.Group(); g.add(padM());
+  putN(g, BX(11.4, 4.6, 8.4), LL('#6a3de8'), 0, 2.4, 0); putN(g, BX(12, .5, 9), LL('#fff6ff'), 0, 4.85, 0);
+  putN(g, BX(9.6, 3.6, .1), LL('#00c4cc', { emissive: '#00a0a8', emissiveIntensity: .6 }), 0, 2.7, 4.24);
+  const cv = planeN(textTexN('Canva', '#ffffff', 'rgba(106,61,232,1)', 768, 256, '900 170px Zain, sans-serif', 60), 8, 2.7); cv.position.set(0, 2.7, 4.42); g.add(cv);
+  [['#ff4d6d', -3.6], ['#ffd45a', -1.2], ['#2ee07f', 1.2], ['#00c4cc', 3.6]].forEach(([c, x]) => putN(g, new THREE.SphereGeometry(.9, 14, 10), LL(c, { emissive: c, emissiveIntensity: .5 }), x, 5.9, 0));
+  const lg = planeN(textTexN('Canva', '#ffffff', '#00c4cc', 768, 256, '900 170px Zain, sans-serif', 60), 9, 3); lg.position.set(0, 12.2, 0); g.add(lg); putN(g, CYN(.14, .14, 6.5), LL('#d9d0ff'), 0, 8.8, 0);
+  return g; }
+function numbersTower() { const g = new THREE.Group(); g.add(padM());
+  putN(g, CYN(3.4, 4, 3, 18), LL('#2c3548'), 0, 1.6, 0); putN(g, CYN(1.5, 2.2, 14, 14), LL('#39445c'), 0, 9.6, 0);
+  for (const y of [5, 8.5, 12, 15.5]) putN(g, new THREE.TorusGeometry(2.1 - (y - 5) * .06, .22, 8, 28).rotateX(Math.PI / 2), LL('#2ee07f', { emissive: '#1fb85f', emissiveIntensity: .8 }), 0, y, 0);
+  putN(g, CYN(.12, .12, 6), LL('#cfd8e6'), 0, 19.6, 0); putN(g, new THREE.SphereGeometry(.45, 12, 10), LL('#ff4a52', { emissive: '#ff2a35', emissiveIntensity: 1.2 }), 0, 22.8, 0);
+  const ph = planeN(textTexN('+967 📱', '#ffffff', '#12803f', 700, 256, '900 120px Zain, "Noto Color Emoji", sans-serif'), 7.4, 2.7); ph.position.set(0, 25.8, 0); g.add(ph);
+  return g; }
+for (const [id, fn] of [['ai', aiLab], ['studio', studio], ['numbers', numbersTower]]) { const g = fn(); g.position.copy(svPos(id)); g.scale.setScalar(1.3); scene.add(g); newB[id] = g; }
+const SVTOP = { ai: 17, studio: 17, numbers: 36 };
+
+
+export { newB, SVTOP, projects, trees, flags, waveFlags, setNight, getNight, bank, shahid,  THREE, renderer, scene, camera, houses, storeH, cinema, mosque, groundMat, sky, dust, CITY, CELL, cellPos, SV, svPos, plotN, plotM, ghost, pad, sprite };
