@@ -463,4 +463,4 @@ for (const [id, fn] of [['ai', aiLab], ['studio', studio], ['numbers', numbersTo
 const SVTOP = { ai: 17, studio: 17, numbers: 36 };
 
 
-export { newB, SVTOP, projects, trees, flags, waveFlags, setNight, getNight, bank, shahid,  THREE, renderer, scene, camera, houses, storeH, cinema, mosque, groundMat, sky, dust, CITY, CELL, cellPos, SV, svPos, plotN, plotM, ghost, pad, sprite };
+export { FLAGS, texFor, newB, SVTOP, projects, trees, flags, waveFlags, setNight, getNight, bank, shahid,  THREE, renderer, scene, camera, houses, storeH, cinema, mosque, groundMat, sky, dust, CITY, CELL, cellPos, SV, svPos, plotN, plotM, ghost, pad, sprite };
