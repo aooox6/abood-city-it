@@ -17,7 +17,7 @@ if (towerList.length) { const tb = towersBounds(); bx0 = Math.min(bx0, tb.x0 - 6
 // ---- controls
 const controls = new OrbitControls(camera, renderer.domElement);
 controls.enableDamping = true; controls.dampingFactor = .09; controls.screenSpacePanning = false;
-controls.minDistance = 6; controls.maxDistance = 520; controls.maxPolarAngle = Math.PI / 2 - .03; controls.rotateSpeed = .7; controls.panSpeed = .9; controls.zoomSpeed = .9;
+controls.minDistance = 6; controls.maxDistance = 900; controls.maxPolarAngle = Math.PI / 2 - .03; controls.rotateSpeed = .7; controls.panSpeed = .9; controls.zoomSpeed = .9;
 controls.touches = { ONE: THREE.TOUCH.ROTATE, TWO: THREE.TOUCH.DOLLY_PAN };
 controls.target.set(0, 2, 0); camera.position.set(130, 150, 250);
 let tween = null; const ease = (t) => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
@@ -68,7 +68,7 @@ $('zin').onclick = () => { const d = camera.position.clone().sub(controls.target
 $('zout').onclick = () => { const d = camera.position.clone().sub(controls.target).multiplyScalar(1.6); flyTo(controls.target.clone().add(d), controls.target.clone(), .5); };
 $('gnd').onclick = () => { const t = controls.target.clone(); t.y = 3; const d = new THREE.Vector3(camera.position.x - t.x, 0, camera.position.z - t.z); if (d.lengthSq() < 1) d.set(0, 0, 1); d.setLength(20); flyTo(new THREE.Vector3(t.x + d.x, 3.4, t.z + d.z), t, 1.1); };
 const nb = $('nite'); nb.onclick = () => { const n = setNight(!getNight()); nb.textContent = n ? '☀️' : '🌙'; nb.setAttribute('aria-label', n ? 'وضع النهار' : 'وضع الليل'); document.body.classList.toggle('night', n); };
-$('twr').onclick = () => { if (!towerList.length) return; const tb = towersBounds(); const cx = (tb.x0 + tb.x1) / 2, cz = (tb.z0 + tb.z1) / 2; flyTo(new THREE.Vector3(cx - 40, 55, cz + 120), new THREE.Vector3(cx, 30, cz), 2.2); };
+$('twr').onclick = () => { if (!towerList.length) return; flyTo(new THREE.Vector3(-110, 230, 320), new THREE.Vector3(-20, 240, -330), 2.4); };
 $('top2').onclick = () => { const t = controls.target.clone(); t.y = 2; flyTo(new THREE.Vector3(t.x + 40, 190, t.z + 110), t, 1.3); };
 // ---- service buttons (WhatsApp) above cinema / future services
 const WA = '<svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.4 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.8.9c.3.1.5.2.5.3.1.2.1.8-.1 1.4z"/></svg>';
